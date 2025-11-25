@@ -34,7 +34,7 @@ if uploaded_file is not None:
     # - 연습용(비행기/자동차) 모델이었다면: (32, 32)
     # - 실전용(구글 드라이브) 모델이었다면: (224, 224)
     # 일단 (224, 224)로 해둘게. 만약 또 에러 나면 이걸 (32, 32)로 바꿔봐!
-    target_size = (224, 224) 
+    target_size = (32, 32) 
     
     img = image.resize(target_size)
     img_array = np.array(img) / 255.0
@@ -62,3 +62,4 @@ if uploaded_file is not None:
     except Exception as e:
         st.error(f"예측 중 에러 발생: {e}")
         st.info("💡 힌트: 코드 중간에 있는 'target_size' 숫자를 (32, 32)로 바꿔보세요.")
+
